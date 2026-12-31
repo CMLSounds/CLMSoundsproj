@@ -1,0 +1,981 @@
+CLMSOUNDS — 02 Gabinetes Altofalantes
+Total: 969 candidatos
+Classificação preliminar por caminho; licenças não verificadas.
+
+=== Baixo (24) ===
+
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 4033 A107.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 4033 AH.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 57 A107.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 57 AH.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 D6 A107.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 D6 AH.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 e602 A107.wav
+IRs/AMP.ir/Bass - Ampeg SVT 8x10/Bass - Ampeg SVT 8x10/Ampeg 8x10 e602 AH.wav
+IRs/AMP.ir/Bass - Ampeg SVT/Bass - Ampeg SVT/Ampeg SVT Beta52.wav
+IRs/AMP.ir/Bass - Ampeg SVT/Bass - Ampeg SVT/Ampeg SVT Bright Beta52.wav
+IRs/AMP.ir/Bass - Ampeg SVT/Bass - Ampeg SVT/Ampeg SVT Bright Neumann.wav
+IRs/AMP.ir/Bass - Ampeg SVT/Bass - Ampeg SVT/Ampeg SVT Neumann.wav
+IRs/AMP.ir/Bass - Ampeg SVT/Bass - Ampeg SVT/Ampeg SVT SM57 off Axis.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 4033 A107.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 4033 AH.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 57 A107.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 57 AH.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 D6 A107.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 D6 AH.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 e602 A107.wav
+IRs/AMP.ir/Bass - Eden 4x10/Bass - Eden 4x10/Eden 4x10 e602 AH.wav
+IRs/AMP.ir/Bass - SWR 15/Bass - SWR 15/SWR 15 4050 48.wav
+IRs/AMP.ir/Bass - SWR 15/Bass - SWR 15/SWR 15 441 Cent  48s.wav
+IRs/AMP.ir/Bass - SWR 15/Bass - SWR 15/SWR 15 441 edge - 6dB.wav
+
+=== Combos e amplificadores microfonados (143) ===
+
+IRs/AMP.ir/Fender 59 Bassman reissue/Fender 59 Bassman reissue/Fender Bassman AT4050.wav
+IRs/AMP.ir/Fender 59 Bassman reissue/Fender 59 Bassman reissue/Fender Bassman NeumannUi87.wav
+IRs/AMP.ir/Fender 59 Bassman reissue/Fender 59 Bassman reissue/Fender Bassman SM57 off Axis.wav
+IRs/AMP.ir/Fender 59 Bassman reissue/Fender 59 Bassman reissue/Fender Bassman SM57.wav
+IRs/AMP.ir/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux AT4050.wav
+IRs/AMP.ir/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux NeumannUi87.wav
+IRs/AMP.ir/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux SM57 off Axis.wav
+IRs/AMP.ir/Fender 68 Vibrolux Reverb/Fender 68 Vibrolux Reverb/Fender 68-Vibrolux SM57.wav
+IRs/AMP.ir/Fender 81 Super Champ/Fender 81 Super Champ/Fender SuperChamp AT4050.wav
+IRs/AMP.ir/Fender 81 Super Champ/Fender 81 Super Champ/Fender SuperChamp Neumann U-87.wav
+IRs/AMP.ir/Fender 81 Super Champ/Fender 81 Super Champ/Fender SuperChamp SM57 off Axis.wav
+IRs/AMP.ir/Fender 81 Super Champ/Fender 81 Super Champ/Fender SuperChamp SM57.wav
+IRs/AMP.ir/Fender Bassman/Fender Bassman/Fender Bassman.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_00.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_01.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_02.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_03.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_04.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_05.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_06.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_07.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_08.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_09.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_10.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_11.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_12.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_13.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_14.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_15.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_16.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_17.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton floor_18.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_00.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_01.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_02.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_03.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_04.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_05.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_06.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_07.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_08.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_09.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_10.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_11.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_12.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_13.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_14.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_15.wav
+IRs/AMP.ir/Fender Princeton/Fender Princeton/Princeton up_16.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_00.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_01.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_02.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_03.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_04.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_05.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_06.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_07.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_08.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_09.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_10.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_11.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_12.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_13.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_14.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_15.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_16.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_17.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr floor_18.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_01.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_02.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_03.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_04.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_05.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_06.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_07.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_08.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_09.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_10.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_11.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_12.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_13.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_14.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_15.wav
+IRs/AMP.ir/Fender Pro Junior/Fender Pro Junior/Pro Jr up_16.wav
+IRs/AMP.ir/Fender Tweed Champ 58/Fender Tweed Champ 58/Fender Tweed Champ 58.wav
+IRs/AMP.ir/Marshall G15R/Marshall G15R/marshall G15R reverb.wav
+IRs/AMP.ir/Marshall G15R/Marshall G15R/marshall G15R.wav
+IRs/AMP.ir/Marshall JCM2000/Marshall JCM2000/Marshall JCM2000 SM57 off Axis.wav
+IRs/AMP.ir/Marshall JCM2000/Marshall JCM2000/Marshall JCM2000 SM57.wav
+IRs/AMP.ir/Marshall Plexi/Marshall Plexi/Marshall Plexi SM57 off Axis.wav
+IRs/AMP.ir/Marshall Plexi/Marshall Plexi/Marshall Plexi SM57.wav
+IRs/AMP.ir/Matchless Chieftain 2x12/Matchless Chieftain 2x12/Matchless Chieftain SM57 off Axis.wav
+IRs/AMP.ir/Matchless Chieftain 2x12/Matchless Chieftain 2x12/Matchless Chieftain SM57.wav
+IRs/AMP.ir/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 4050 Off ax 48s.wav
+IRs/AMP.ir/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 4050 on ax 48s.wav
+IRs/AMP.ir/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 441 Edge 48s.wav
+IRs/AMP.ir/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 (12 inch)/Mesa Boogie Studio 22 441 On 48s.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_00.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_01.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_02.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_03.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_04.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_05.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_06.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_07.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_08.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_09.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_10.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_11.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_12.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_13.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_14.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_15.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_16.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_17.wav
+IRs/AMP.ir/Mesa Nomad 55/Mesa Nomad 55/Mesa_18.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 4050 Centre  1in 48s.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 4050 edge 48 sec.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 4050 Off Ax Correct 4.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 4050 off Ax louder.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 4050 Off axis 48s.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 4050 Onax 6in 48s.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 441  Centre 6in.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 441 48sec edge 6in.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 441 off 48s.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 441 Offax softer 48s.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 441 onax 48s.wav
+IRs/AMP.ir/Peavey Delta Blues 15/Peavey Delta Blues 15/Delta 48s 441 6in cent.wav
+IRs/AMP.ir/Randall/Randall/Randall E609_new.wav
+IRs/AMP.ir/Randall/Randall/Randall MD421 new.wav
+IRs/AMP.ir/Randall/Randall/Randall RodeNT1 new.wav
+IRs/AMP.ir/Randall/Randall/Randall RodeNT1.wav
+IRs/AMP.ir/Randall/Randall/Randall SM57 new.wav
+IRs/AMP.ir/Randall/Randall/Randall SM57.wav
+IRs/AMP.ir/Randall/Randall/Randall SM58 new1.wav
+IRs/AMP.ir/Randall/Randall/Randall SM58 new2.wav
+IRs/AMP.ir/Randall/Randall/Randall SM58 new3.wav
+IRs/AMP.ir/Randall/Randall/Randall SM58.wav
+IRs/AMP.ir/Randall/Randall/Randall TLM103 new.wav
+IRs/AMP.ir/Randall/Randall/Randall TLM103.wav
+IRs/AMP.ir/Randall/Randall/Randall U87G.wav
+IRs/AMP.ir/Randall/Randall/Randall U87G_new.wav
+IRs/AMP.ir/Randall/Randall/Randall VM1 new.wav
+
+=== Guitarra (802) ===
+
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100B 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100B 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100B 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100B 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100B 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Beta 52/BETA52 9100B 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100B 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100B 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100B 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100B 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100B 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Bluebird/BBIRD 9100B 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100B 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100B 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100B 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100B 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100B 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/C214/C214 9100B 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode1 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode1 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode1 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode1 9100A 1960A P4_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode2 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode2 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode2 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode2 9100A 1960A P4_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode3 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode3 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode3 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/E906/E906Mode3 9100A 1960A P4_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100B 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100B 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100B 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100B 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100B 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/I5/I5 9100B 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/MD421 MKII/MD421 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/MD421 MKII/MD421 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/MD421 MKII/MD421 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/MD421 MKII/MD421 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/MD421 MKII/MD421 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/MD421 MKII/MD421 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/OM5/OM5 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/OM5/OM5 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/OM5/OM5 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/OM5/OM5 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/OM5/OM5 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/OM5/OM5 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100B 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100B 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100B 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100B 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100B 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/SM81/SM81 9100B 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Sputnik/SPUT-C 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Sputnik/SPUT-C 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/Sputnik/SPUT-C 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-C 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-C 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-C 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-F8 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-F8 9100A 1960A P2 WHAAAT_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-F8 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-F8 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-O 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-O 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/ST59/ST59-O 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P10_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P4_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P5_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P6_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P7_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P8_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A P9_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960A Way Far Back_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P10_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P1_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P2_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P3_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P4_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P5_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P6_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P7_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P8_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B P9_dc.wav
+IRs/AMP.ir/AEmpulses_v1/AEmpulses v1/TLM103/TLM103 9100A 1960B Way Far Back_dc.wav
+IRs/AMP.ir/AES_24_192sfiPack3/AES_24_192sfiPack3/AES_big_4x10.wav
+IRs/AMP.ir/AES_24_192sfiPack3/AES_24_192sfiPack3/AES_big_EV_4x12.wav
+IRs/AMP.ir/AES_24_192sfiPack3/AES_24_192sfiPack3/AES_big_Vint30_4x12.wav
+IRs/AMP.ir/AES_24_192sfiPack3/AES_24_192sfiPack3/AES_close_4x10.wav
+IRs/AMP.ir/AES_24_192sfiPack3/AES_24_192sfiPack3/AES_close_EV_4x12.wav
+IRs/AMP.ir/AES_24_192sfiPack3/AES_24_192sfiPack3/AES_close_Vint30_4x12.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/1on-pres5.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/1on-pres8.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/1on-preshigh.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/2off-pres5.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/2off-pres8.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/2off-preshigh.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/s-pres5.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/s-pres8.wav
+IRs/AMP.ir/catharsis-awesometime-fredman/catharsis-awesometime-fredman/s-preshigh.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K ct 12in.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K ct 4in Ofax.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K ct 4in.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K ct 6in.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K Ct Ofax.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K Ct Omni 2in.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K Ct Omni Ofax.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K Ct Omni.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K md a.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K md b.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K md Ofax.wav
+IRs/AMP.ir/Celestion G12H C4000b/Celestion G12H C4000b/G12h C4K Prox.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 ct 2in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 ct 3in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 ct 4in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 ct 5in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 ct Ofax.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 ct.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 eg Ofax.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 eg.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 md a 2in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 md a 3in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 md a 4in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 md Ofax.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 md.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 Ofax 2in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 Ofax 3in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 Ofax 4in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 Ofax 5in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 Ofaxb 3in.wav
+IRs/AMP.ir/Celestion G12H M160/Celestion G12H M160/G12h M160 Prox.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Centre.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 ct -+in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 ct 1-+in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 ct 1in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 ct 2in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 ct ofax.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 eg ofax.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 eg.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md a.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md b.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md c.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md d.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md e.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md f.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md ofax.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md Prox Ofax ct.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 md Prox Ofax eg.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax30 1in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax45 1-+in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax45 1in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax45 2in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax50 1in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax60 1in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Ofax80 1in.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Prox Ofax.wav
+IRs/AMP.ir/Celestion G12H SM57/Celestion G12H SM57/G12h 57 Prox.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_00.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_01.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_02.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_03.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_04.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_05.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_06.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_07.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_08.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_09.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_10.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_11.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_12.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_13.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_14.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_15.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_16.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_17.wav
+IRs/AMP.ir/Celestion Sidewinder/Celestion Sidewinder/Sidewinder floor_18.wav
+IRs/AMP.ir/Celestion Vintage 30 4x12/Celestion Vintage 30 4x12/Vintage 30 4x12 big.wav
+IRs/AMP.ir/Celestion Vintage 30 4x12/Celestion Vintage 30 4x12/Vintage 30 4x12 close.wav
+IRs/AMP.ir/Electrovoice 12/Electrovoice 12/EV 12L 441 Cent 48s.wav
+IRs/AMP.ir/Electrovoice 12/Electrovoice 12/Ev 12L 441 Edge 48s .wav
+IRs/AMP.ir/Electrovoice 12/Electrovoice 12/EV12L 4050 on ax 48 sec.wav
+IRs/AMP.ir/Electrovoice 4x12/Electrovoice 4x12/Electrovoice 4x12 big.wav
+IRs/AMP.ir/Electrovoice 4x12/Electrovoice 4x12/Electrovoice 4x12 close.wav
+IRs/AMP.ir/Fredman-Impulses/Fredman-Impulses/EDGE -1 I Inch ala Sneap pic.wav
+IRs/AMP.ir/Fredman-Impulses/Fredman-Impulses/Fredman Angled.wav
+IRs/AMP.ir/Fredman-Impulses/Fredman-Impulses/Fredman Straight.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/01a_v4-4x12-v30_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/01b_v4-4x12-v30_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/01c_v4-4x12-v30_i5 421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/01d_v4-4x12_v30_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/02a_cob-4x12_gb_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/02b_cob-4x12-gb_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/02c_cob-4x12-gb_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/02d_cob-4x12-gb_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/03a_mes-2x12-gs1275_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/03b_mes-2x12-gs1275_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/03c_mes-2x12-gs1275_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/03d_mes-2x12-gs1275_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/04a_mes-2x12-v30_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/05a_mes-2x12-v30_i5-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/06a_v4-4x12-v30_57-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/07a_v4-4x12-v30_57-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/08a_v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/09a_cob-4x12-gb_57-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/10a_mes-2x12-v30_57-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/11a_mes-2x12-v30_ 57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/12a_mes-2x12-gs1275_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/13a-mes-2x12-gs1275_57-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/14a-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/14b-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/14c-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/15a-cob-4x12-gb_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/15b-cob-4x12-gb_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/15c-cob-4x12-gb_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/16a-mes-2x12-gs1275_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/16b-mes-2x12-gs1275_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/16c-mes-2x12-gs1275_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/17a-mes-2x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/17b-mes-2x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/17c-mes-2x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/18a-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/18b-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/18c-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/18d-v4-4x12-v30_57nx-421.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/19a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/19b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/19c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/19d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/20a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/20b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/20c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/20d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/21a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/21b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/21c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/21d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/22a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/22b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/22c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/22d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/23a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/23b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/23c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/23d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/24a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/24b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/24c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/24d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/25a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/25b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/25c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/25d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/26a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/26b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/26c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/26d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/27a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/27b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/27c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/27d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/28a-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/28b-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/28c-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/28d-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/29a-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/29b-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/29c-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/29d-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/30a-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/30b-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/30c-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 1-30/Guitar Cab Impulse Files 1-30/30d-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/31a-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/31b-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/31c-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/31d-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/32a-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/32b-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/32c-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/32d-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/33a-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/33b-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/33c-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/33d-cob-4x12-gb_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/34a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/34b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/34c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/34d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/35a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/35b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/35c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/35d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/36a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/36b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/36c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/36d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/37a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/37b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/37c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/37d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/38a-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/38b-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/38c-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/38d-v4-4x12-v30_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/39a-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/39b-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/39c-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/39d-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/40a-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/40b-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/40c-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/40d-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/41a-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/41b-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/41c-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/41d-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/42a-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/42b-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/42c-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/42d-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/43a-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/43b-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/43c-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/43d-spln-4x12-gvnr_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/44a-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/44b-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/44c-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/44d-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/45a-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/45b-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/45c-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/45d-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/46a-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/46b-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/46c-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/46d-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/47a-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/47b-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/47c-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/47d-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/48a-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/48b-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/48c-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/48d-spln-4x12-mano_57nx-i5.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/49a-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/49b-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/49c-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/49d-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/50a-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/50b-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/50c-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 31 to 50/Guitar Cab Impulse Files 31 to 50/50d-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/51a-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/51b-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/51c-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/51d-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/52a-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/52b-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/52c-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/52d-cob-4x12-gb_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/53a-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/53b-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/53c-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/53d-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/54a-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/54b-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/54c-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/54d-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/55a-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/55b-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/55c-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/55d-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/56a-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/56b-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/56c-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/56d-v4-4x12-v30_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/57a-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/57b-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/57c-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/57d-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/58a-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/58b-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/58c-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/58d-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/59a-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/59b-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/59c-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/59d-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/60a-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/60b-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/60c-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Guitar Cab Impulse Files 51-60/Guitar Cab Impulse Files 51-60/60d-mes-2x12-gs1275_57-57nx.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright beta91.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_441 off axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_441 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_beta91 rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_ed911 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_m930 on axis1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_m930 on axis2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_m930 rm1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_m930 rm2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_m930 rm3.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_m930 von hinten.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_mpc rm1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_mpc rm2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_mpc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_nt2 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_nt2 rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_sm57 off axis1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_sm57 off axis2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_sm57 on axis1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_sm57 on axis2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_sm57 on axis3.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_sm57 on axis4.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_bright_channel/vox intern bright_u87.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright GF flur.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright GF front.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright GF1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright GF2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright m930 off axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright m930 on axis1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright m930 on axis2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright nt2 off axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright nt2 on axis1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom _bright nt2 on axis2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom bright_u87 1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_bright/vox custom bright_u87 2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_normal/vox custom _normal m930 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_normal/vox custom _normal m930 rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_normal/vox custom normal_u87 1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_normal/vox custom normal_u87 2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_normal/vox normal raum the big bang.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_Custom_4x12_normal/vox normal the big bang.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_441 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_ed911 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_m930 on axis1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_m930 on axis2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_m930 rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_m930 von hinten.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_sm57 on axis.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/AC30_normal_channel/vox intern normal_u87.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C414- Off axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C414- Off axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C414- On axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C414- On axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C87- Off axis - far.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C87- Off axis - near.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C87- On axis - far.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - C87- On axis - near.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D20- Off axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D20- Off axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D20- On axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D20- On axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D421- Off axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D421- Off axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D421- On axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D421- On axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D441- Off axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D441- Off axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D441- On axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D441- On axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D57- Off axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D57- Off axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D57- On axis - far_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Brohymn Mesa 24 impulses/4x12 - D57- On axis - near_dc.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Edge, 1 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Edge, 12 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Edge, 6 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Edge, Grille.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Off Axis, 1 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Off Axis, 12 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Off Axis, 6 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 Off Axis, Grille.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 On Axis, 1 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 On Axis, 12 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 On Axis, 6 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Against Wall/57 On Axis, grille.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Edge, 1 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Edge, 12 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Edge, 6 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Edge, grille.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Off Axis, 1 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Off Axis, 12 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Off Axis, 6 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 Off Axis, Grille.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 On Axis, 1 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 On Axis, 12 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 On Axis, 6 in.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Fender Champ/Mid-room/57 On Axis, grille.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ BBAE 0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ BBAE-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ BBAE-half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ BETWEEN 0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ BETWEEN-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ BETWEEN-HALF.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ CENTRE 0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ CENTRE-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ CENTRE-HALF.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ CENTRE45 0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ CENTRE45-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ CENTRE45-HALF.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ EDGE 0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ EDGE-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ EDGE-HALF.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ FRED45 0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ FRED45-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/JJ Powertube Impulses/GuitarHack JJ FRED45-HALF.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Between-1 bottom speaker.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Between-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Between-1andhalf.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Between-half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Between0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Centre -1 bottom speaker.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Centre-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Centre-half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Centre0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Edge Sneap.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Edge-1 bottom speaker.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Edge-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Edge-1andhalf.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Edge-half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Full Set Straight/Edge0.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Samples/BBAC-Half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Samples/Between- Half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Samples/Edge-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Samples/Edge-Half.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Louder JJ Powertube Impulses Samples/Inch off Edge-1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Between 45.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Between Straight -10.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Between Straight -20.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Centre 45.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Edge 45.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Edge Straight -10.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Edge Straight -20.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Fredman Angled -10.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Fredman Angled -5.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Multiple Fredman, Straight and 45/GuitarHack Fredman Straight -20.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Original 3 Impulses/GuitarHack Original Between.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Original 3 Impulses/GuitarHack Original Centre.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Original 3 Impulses/GuitarHack Original Edge.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Single Fredman Style and Sneap Edge/EDGE -1 I Inch ala Sneap pic.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Single Fredman Style and Sneap Edge/Fredman Angled.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/GuitarHacks Impulses/Single Fredman Style and Sneap Edge/Fredman Straight.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall 4033-02.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall 4033-03.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall 4033-04.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall 421-02.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall 421-03.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall 421-04.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall raum-02.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall raum-03.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900-blue-jubilee_GK2009/GK09 -marshall raum-04.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 1-nt2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 1-rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 1-sm57.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 2-nt2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 2-rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 2-sm57.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 3-nt2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 3-rm.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/JCM900_Setup_the_sea/JCM900 3-sm57.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-alt_2mtg bright_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-alt_421_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-alt_at4033_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-neu_2mtg_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-neu_421_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-raum_at4033-1_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-raum_at4033-2_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-raum_m94-brilliant_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_brilliant/londoncity_fish-raum_m94-normal_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity-normal_fishalt_at4033_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity-normal_fishalt_mtg_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity-normal_fishalt_sm57_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity-normal_fishneu_at4033_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity-normal_fishneu_mtg_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity-normal_fishneu_sm57_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/londoncity_punk-cab_normal/londoncity_fish-L_2mtg normal_dc_K.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+ 1 off axis 1_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+ 1 off axis 2_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+ 1 off axis 3_01.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 +1Left 0P-0R.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 45 1_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 off axis 2_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 off axis 3_01.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 on axis +1_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 on axis +2_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 on axis +3_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 on axis +4_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+0 on axis loud_01.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 +1Left 0P-0R.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 Center 0P-0R.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 on axis +1_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 on axis +2_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 on axis +3_01.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 on axis +4_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/+1 on axis _00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57 +1_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57 +2_04.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57 +3_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57 10_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57 45_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57 C 12_02.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B +1_01.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B +2_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B +3_01.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B 10_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B 45_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B C +1__02.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/57B C_00.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Marshall 1960A T75 SM57/D+1 On Axis+1Left.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange Custom 4x12/orange cust_m930 1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange Custom 4x12/orange cust_m930 2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange Custom 4x12/orange cust_sm57 1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange Custom 4x12/orange cust_sm57 2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange Custom 4x12/orange cust_sm57 3.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange Custom 4x12/orange cust_u87.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange_Gtr_Setup_the_big_bang/orange raum.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange_Gtr_Setup_the_big_bang/orange sm57.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Orange_Gtr_Setup_the_big_bang/orange sm7.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Rectifier_Setup_da_impact/rectifier AT4033_impact.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Rectifier_Setup_da_impact/rectifier sm57_impact.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-angle45-close-edge.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-angle45-close.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-angle45-far-edge.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-angle45-far.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-center-close.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-center-far.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-straigth-close-edge.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/HR-412-SM58-straigth-far-edge.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR10.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR11.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR12.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR13.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR14.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR15.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR2.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR3.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR4.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR5.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR6.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR7.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR8.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/IR9.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/VS-412-SM58-angle45-close.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Soldano 412B/VS-412-SM58-center-close.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vintage_Marshall_setup_da_impact/marshall-1_impact.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vintage_Marshall_setup_da_impact/marshall-2_impact.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vintage_Marshall_setup_da_impact/marshall-3_impact.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vintage_Marshall_setup_da_impact/marshall-4_impact.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vox_Gtr_Setup_the_big_bang/vox bright1 raum.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vox_Gtr_Setup_the_big_bang/vox bright1.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vox_Gtr_Setup_the_big_bang/vox bright2a.wav
+IRs/AMP.ir/Impulses - Guitar speaker cabinets/Vox_Gtr_Setup_the_big_bang/vox bright2b.wav
+IRs/AMP.ir/Jensen 10 inch/Jensen 10 inch/Jensen 10 4050 Off ax 48.wav
+IRs/AMP.ir/Jensen 10 inch/Jensen 10 inch/Jensen 10 4050 onax 48s.wav
+IRs/AMP.ir/Jensen 10 inch/Jensen 10 inch/Jensen 10 441 Off ax 48s.wav
+IRs/AMP.ir/Jensen 10 inch/Jensen 10 inch/Jensen 10 441 onax 48s.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/ 57B C_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+ 1 off axis 1_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+ 1 off axis 2_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+ 1 off axis 3_01.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 +1Left 0P-0R.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 45 1_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 off axis 2_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 off axis 3_01.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 on axis +1_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 on axis +2_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 on axis +3_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 on axis +4_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+0 on axis loud_01.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 +1Left 0P-0R.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 Center 0P-0R.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 on axis +1_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 on axis +2_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 on axis +3_01.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 on axis +4_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/+1 on axis _00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57 +1_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57 +2_04.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57 +3_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57 10_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57 45_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57 C 12_02.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57B +1_01.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57B +2_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57B +3_01.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57B 10_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57B 45_00.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/57B C +1__02.wav
+IRs/AMP.ir/Marshall 1960A Impulses/Marshall 1960A Impulses/Marshall 1960A T75 SM57/D+1 On Axis+1Left.wav
+IRs/AMP.ir/Peavey 4x10/Peavey 4x10/Peavey 4x10 big.wav
+IRs/AMP.ir/Peavey 4x10/Peavey 4x10/Peavey 4x10 close.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] FRMS 4x12 V30/FRMS 4x12 V30 57 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 02.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 03.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 04.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 05.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 06.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 07.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 08.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 09.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 10.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB OS 4x12 V30/MB OS 4x12 V30 57 11.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 02.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 03.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 04.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 05.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 06.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 07.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MB Trad 4x12 V30/MB Trad 4x12 V30 57 08.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] MSH 60 4x12 V30 + G12 (XP)/MSH 60 V30 57 - 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Between 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Between 02.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Between 03.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Between 04.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Center 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Center 02.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Center 03.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Center 04.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 Center 05.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 01.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 02.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 03.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 04.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 05.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 06.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 07.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 08.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 09.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 10.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 11.wav
+IRs/AMP.ir/Sperimental Pack 1.0.9/[SP] NGL Pro 4x12 V30/NGL Pro 4x12 V30 57 New 12.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/blackbird/CarvinLegacy_SM57_Centre_1cm.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/blackbird/CarvinLegacy_SM57_OFF_Axis.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/ 57B C_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+ 1 off axis 1_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+ 1 off axis 2_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+ 1 off axis 3_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 45 1_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 off axis 2_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 off axis 3_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 on axis +1_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 on axis +2_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 on axis +3_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 on axis +4_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+0 on axis loud_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+1 on axis +1_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+1 on axis +2_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+1 on axis +3_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+1 on axis +4_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/+1 on axis _00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/5150 Off center_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57 +1_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57 +2_04.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57 +3_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57 10_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57 45_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57 C 12_02.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57B +1_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57B +2_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57B +3_01.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57B 10_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57B 45_00.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/57B C +1__02.wav
+IRs/AMP.ir/UltimateMetal Guitar Impulse Files/UltimateMetal Guitar Impulse Files/kaomao - Marshall 1960A T75 SM57 Impulse Files/Mesa4x12_IR.wav

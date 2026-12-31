@@ -1,0 +1,1151 @@
+CLMSOUNDS — 04 Ambientes
+Total: 1142 candidatos
+Classificação preliminar por caminho; licenças não verificadas.
+
+=== Altiverb AEIR formato proprietario (44) ===
+
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/01-Ropery/01-Ropery-KM184-Stereo-48K-SWEEP.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/01-Ropery/01-Ropery-ST450-HpxBinaural.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/01-Ropery/01-Ropery-ST450-HpxStereo.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/02 Tarred Yarn Store/02-Tarred Yarn Store-DPA-Stereo-48K-SWEEP.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/02 Tarred Yarn Store/02-Tarred Yarn Store-KM184-Stereo-48K-SWEEP.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/02 Tarred Yarn Store/02a-TYS01-ST450-HpxBinaural.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/02 Tarred Yarn Store/02a-TYS01-ST450-HpxStereo.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/02 Tarred Yarn Store/02b-TYS02-ST450-HpxBinaural.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/02 Tarred Yarn Store/02b-TYS02-ST450-HpxStereo.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-3SlipMezzanine-DPA4061-stereo-48K.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-No3SlipMezz-ST450-HpxBinaural.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-No3SlipMezz-ST450-HpxStereo.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-Slip3 Mezzanine-KM184-centre.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-Slip3 Mezzanine-KM184-CentreInward.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-Slip3 Mezzanine-KM184-Distant.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-Slip3 Mezzanine-KM184-mid space.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03a-Number 3 Slip Mezzanine/03a-Slip3 Mezzanine-KM184-north side.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03b-Number 3 Slip Ground Floor/03b-3SlipGroundFloor-DPA4061-stereo-48K.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03b-Number 3 Slip Ground Floor/03b-No3SlipGF-ST450-HpxBinaural.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/03-Number 3 Slip/03b-Number 3 Slip Ground Floor/03b-No3SlipGF-ST450-HpxStereo.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/04-Cavalier/04a-Cavalier_RearMess01-DPA4061-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/04-Cavalier/04a-Cavalier_RearMess02-DPA4061-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/04-Cavalier/04b-Cavalier_FrontMess01-DPA4061-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/04-Cavalier/04b-Cavalier_FrontMess02-DPA4061-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/05-Ocelot/05a_Ocelot_Front-DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/05-Ocelot/05b_Ocelot_Rear-DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06a-Cellar/06a-CHouse-Cellar-KM184-stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06a-Cellar/06a_CHouse-Cellar_DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06b-Billiard Room/06b-CHouse-Billiard Room-KM184-stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06b-Billiard Room/06b_CHouse-GF_BilliardRoom_DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06c-Drawing Room/06c-CHouse-1stFlDrawingRoom-KM184-stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06c-Drawing Room/06c_CHouse-1stFl_DrawingRoom_DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06d-2nd Floor Landing/06d-CHouse-2FlLanding-KM184-stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06d-2nd Floor Landing/06d_CHouse-2ndFl_Landing_DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06e - Large Bedroom/06e-CHouse-Bedroom-KM184-stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06e - Large Bedroom/06e_CHouse-2ndFl_LargeBedRoom_DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06f - Admirals Dressing Room/06f-CHouse-AdmiralsDressingRoom-KM184-stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/06-Commissioners House/06f - Admirals Dressing Room/06f_CHouse-2ndFl_AdmiralsDressingRoom_DPA4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/07-Air Raid Shelter/07a-AirRaidShelterCenter-KM184-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/07-Air Raid Shelter/07a-AirRaidShelterCentre-DPA 4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/07-Air Raid Shelter/07b-AirRaidShelterRear-DPA 4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/07-Air Raid Shelter/07b-AirRaidShelterRear-KM184-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/07-Air Raid Shelter/07c-AirRaidShelterFront-DPA 4061-Stereo-48K-BURST.aeir
+IRs/AMP.ir/Sonic Palimpsest - Altiverb IR Library/07-Air Raid Shelter/07c-AirRaidShelterFront-KM184-Stereo-48K-BURST.aeir
+
+=== RIR WAV (1098) ===
+
+IRs/room.ir/OPENAIR/IRs/1st-baptist-nashville/stereo/1st_baptist_nashville_balcony.wav
+IRs/room.ir/OPENAIR/IRs/1st-baptist-nashville/stereo/1st_baptist_nashville_far_close.wav
+IRs/room.ir/OPENAIR/IRs/1st-baptist-nashville/stereo/1st_baptist_nashville_far_wide.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AM_spist_S2R1.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AM_spist_S3R1.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AM_spist_S4R2_1.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AM_spist_S4R2_2.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AR_bformat_S1R1_1.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AR_bformat_S1R1_2.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AR_bformat_S1R1_3.wav
+IRs/room.ir/OPENAIR/IRs/air-museum/b-format/AR_bformat_S1R1_4.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s1r1_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s1r1front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s1r2_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s1r2front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s1r3_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s1r3front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s2r1_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s2r1front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s2r2_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s2r2front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s2r3_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s2r3front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s3r1_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s3r1front_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s4r1_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/alcuin_s4r2_bformat.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s1r1_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s1r2_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s1r3_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s2r1_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s2r2_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s2r3_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s3r1_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s4r1_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/alcuin-college-university-york/b-format/s4r2_spist_bform.wav
+IRs/room.ir/OPENAIR/IRs/arthur-sykes-rymer-auditorium-university-york/b-format/s1r2.wav
+IRs/room.ir/OPENAIR/IRs/arthur-sykes-rymer-auditorium-university-york/b-format/s1r4.wav
+IRs/room.ir/OPENAIR/IRs/arthur-sykes-rymer-auditorium-university-york/b-format/s1r7.wav
+IRs/room.ir/OPENAIR/IRs/arthur-sykes-rymer-auditorium-university-york/b-format/s2r4.wav
+IRs/room.ir/OPENAIR/IRs/arthur-sykes-rymer-auditorium-university-york/b-format/s2r6.wav
+IRs/room.ir/OPENAIR/IRs/arthur-sykes-rymer-auditorium-university-york/b-format/s2r7.wav
+IRs/room.ir/OPENAIR/IRs/central-hall-university-york/b-format/ir_centre_stalls.wav
+IRs/room.ir/OPENAIR/IRs/central-hall-university-york/b-format/ir_row_1c_sl_front.wav
+IRs/room.ir/OPENAIR/IRs/central-hall-university-york/b-format/ir_row_1l_sl_centre.wav
+IRs/room.ir/OPENAIR/IRs/central-hall-university-york/b-format/ir_row_2l_diagonal_mid.wav
+IRs/room.ir/OPENAIR/IRs/central-hall-university-york/b-format/ir_row_3c_centre_front.wav
+IRs/room.ir/OPENAIR/IRs/central-hall-university-york/b-format/ir_row_3l_centre_mid.wav
+IRs/room.ir/OPENAIR/IRs/cliffords-tower/clifford-tower-IR-Bformat/clifford_tower_S1R1_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/cliffords-tower/clifford-tower-IR-Bformat/clifford_tower_S1R2_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/cliffords-tower/clifford-tower-IR-Bformat/clifford_tower_S1R3_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/cliffords-tower/clifford-tower-IR-Bformat/clifford_tower_S2R4_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/1_r_rhcbottom_s_rhc_bottom.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/1_s_mainlevel_r_mainlevel.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/1_s_mainlevel_r_mainlevel2.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/2_r_rhcbottom_s_rhc_mouth.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/2_s_mainlevel_r_mouth.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/3_r_rhcbottom_s_acrosswater.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/3_s_mainlevel_r_furtherin.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/4_r_cragent_s_boathouse.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/4_r_cragent_s_boathouse2.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/5_r_rhcmouth_s_rhcpath.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/6_r_pinholemouth_s_pinholepath.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/7_r_churchmouth_s_churchpath.wav
+IRs/room.ir/OPENAIR/IRs/creswell-crags/b-format/8_r_grundymouth_s_grundypath.wav
+IRs/room.ir/OPENAIR/IRs/dixon-studio-theatre-university-york/b-format/r1_rir_bformat.wav
+IRs/room.ir/OPENAIR/IRs/dixon-studio-theatre-university-york/b-format/r2_rir_bformat.wav
+IRs/room.ir/OPENAIR/IRs/dixon-studio-theatre-university-york/b-format/r3_rir_bformat.wav
+IRs/room.ir/OPENAIR/IRs/dixon-studio-theatre-university-york/b-format/r4_rir_bformat.wav
+IRs/room.ir/OPENAIR/IRs/dixon-studio-theatre-university-york/b-format/r5_rir_bformat.wav
+IRs/room.ir/OPENAIR/IRs/elveden-hall-suffolk-england/stereo/18a_smoking_room.wav
+IRs/room.ir/OPENAIR/IRs/elveden-hall-suffolk-england/stereo/1a_marble_hall.wav
+IRs/room.ir/OPENAIR/IRs/elveden-hall-suffolk-england/stereo/3a_hats_cloaks_the_lord.wav
+IRs/room.ir/OPENAIR/IRs/elveden-hall-suffolk-england/stereo/4a_hats_cloaks_visitors.wav
+IRs/room.ir/OPENAIR/IRs/falkland-palace-bottle-dungeon/b-format/bottledungeon1_sf_edited.wav
+IRs/room.ir/OPENAIR/IRs/falkland-palace-royal-tennis-court/b-format/falkland_tennis_court_b_format.wav
+IRs/room.ir/OPENAIR/IRs/falkland-palace-royal-tennis-court/mono/falkland_tennis_court_omni.wav
+IRs/room.ir/OPENAIR/IRs/falkland-palace-royal-tennis-court/stereo/falkland_tennis_court_ortf.wav
+IRs/room.ir/OPENAIR/IRs/falkland-palace-royal-tennis-court/surround-5-1/falkland_tennis_court_5-0.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_ScaleModel/S1R1_ScaleModel.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_ScaleModel/S1R2_ScaleModel.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_ScaleModel/S2R1_ScaleModel.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_ScaleModel/S2R2_ScaleModel.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_Streched_ScaleModel/IRstreched_S1R1.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_Streched_ScaleModel/IRstreched_S1R2.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_Streched_ScaleModel/IRstreched_S2R1.wav
+IRs/room.ir/OPENAIR/IRs/forest-scale-model/IR_Streched_ScaleModel/IRstreched_S2R2.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/crash_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/hh_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/kick_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/ride_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/snare_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/toma_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/tomb_ir.wav
+IRs/room.ir/OPENAIR/IRs/genesis-6-studio-live-room-drum-set/b-format/tomc_ir.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/b-format/mine_site1_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/b-format/mine_site1_2way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/b-format/mine_site2_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/b-format/mine_site2_2way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/mono/mine_site1_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/mono/mine_site1_2way_mono.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/mono/mine_site2_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/gill-heads-mine/mono/mine_site2_2way_mono.wav
+IRs/room.ir/OPENAIR/IRs/hamilton-mausoleum/b-format/hm2_000_bformat_48k.wav
+IRs/room.ir/OPENAIR/IRs/hamilton-mausoleum/stereo/hm2_000_ortf_48k.wav
+IRs/room.ir/OPENAIR/IRs/hamilton-mausoleum/surround-5-1/hm_williams.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHB1_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHB2_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHF1_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHF2_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHL1_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHL2_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHR1_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-3order-Ambisonic-16channels/IR_EigenmikeHHR2_processed.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHB1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHB2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHF1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHF2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHL1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHL2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHR1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/hendrix-hall/HH-Bformat/IR_EigenmikeHHR2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-001.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-002.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-003.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-004.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-005.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-006.wav
+IRs/room.ir/OPENAIR/IRs/heslington-church-vaa-group-2/b-format/impulseresponseheslingtonchurch-007.wav
+IRs/room.ir/OPENAIR/IRs/hoffmann-lime-kiln-langcliffeuk/b-format/ir_p1.wav
+IRs/room.ir/OPENAIR/IRs/hoffmann-lime-kiln-langcliffeuk/b-format/ir_p2.wav
+IRs/room.ir/OPENAIR/IRs/hoffmann-lime-kiln-langcliffeuk/b-format/ir_p3.wav
+IRs/room.ir/OPENAIR/IRs/hoffmann-lime-kiln-langcliffeuk/b-format/ir_p4.wav
+IRs/room.ir/OPENAIR/IRs/hoffmann-lime-kiln-langcliffeuk/b-format/ir_p5.wav
+IRs/room.ir/OPENAIR/IRs/hoffmann-lime-kiln-langcliffeuk/b-format/ir_p6.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/30s_ESS/Inverse_Sweep_20_to_20000_48000.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/30s_ESS/Sweep_20_to_20000_48000.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/MOZART_ANECHOIC.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/MOZART_HolyTrinity_FreqDomainP1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/MOZART_HolyTrinity_TimeDomainP1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/Quartet_Anechoic.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/Quartet_HolyT_freq_domainP1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/Quartet_HolyT_freq_domainP2.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/Quartet_HolyT_time_domainP1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/CONVOLUTION_EXAMPLES/Quartet_HolyT_time_domainP2.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M10.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M11.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M12.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M13.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M14.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M2.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M3.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M4.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M5.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M6.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M7.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M8.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/01_HOLY_TRIN_M9.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M2.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M3.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M4.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M5.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M6.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M7.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/HolyTrinity_ESS_MEASUREMENTS/02_HOLY_TRIN_M8.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/htcg_voice.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IR_HolyTinity_Mono.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_AVG/AVG_bformat_IR_holyTp1_32_48.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_AVG/AVG_bformat_IR_holyTp2_32_48.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M10acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M11acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M12acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M13acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M14acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M1acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M2acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M3acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M4acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M5acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M6acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M7acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M8acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position1_HolyTrin_M9acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M1acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M2acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M3acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M4acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M5acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M6acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M7acnwav.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/IRs_INDIVIDUAL/bformat_IR_Position2_HolyTrin_M8acn.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/PSALM41__timeDomain_Position1.wav
+IRs/room.ir/OPENAIR/IRs/holy-trinity-church/PSALM41__timeDomain_Position2.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 1 S1-R1.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 10 S2-R6.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 11 S3-R1.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 12 S3-R2.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 13 S3-R3.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 14 S3-R4.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 15 S3-R6.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 2 S1-R2.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 3 S1-R3.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 4 S1-R4.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 5 S1-R5.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 6 S2-R1.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 7 S2-R3.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 8 S2-R4.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/CH Position 9 S2-R5.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/DS S1-R1 (trimmed).wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/DS S1-R1.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 1 S1-R1.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 2 S1-R2.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 3 S1-R6.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 4 S1-R4.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 5 S1-R5.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 6 S2-R5.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 7 S2-R6.wav
+IRs/room.ir/OPENAIR/IRs/house-of-commons-auralizations/auralizations/Auralization Results-20220429T115329Z-001/Auralization Results/HoC Position 8 S2-R7.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/middle_tunnel_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/middle_tunnel_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_a_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_a_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_b_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_b_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_c_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_c_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_d_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_d_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_e_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_e_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_f_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/b-format/tunnel_entrance_f_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/middle_tunnel_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/middle_tunnel_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_a_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_a_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_b_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_b_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_c_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_c_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_d_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_d_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_e_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_e_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_f_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/innocent-railway-tunnel/mono/tunnel_entrance_f_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/jack-lyons-concert-hall-university-york/b-format/rir_jack_lyons_lp1_96k.wav
+IRs/room.ir/OPENAIR/IRs/jack-lyons-concert-hall-university-york/b-format/rir_jack_lyons_lp2_96k.wav
+IRs/room.ir/OPENAIR/IRs/jack-lyons-concert-hall-university-york/b-format/rir_jack_lyons_lp3_96k.wav
+IRs/room.ir/OPENAIR/IRs/jack-lyons-concert-hall-university-york/b-format/rir_jack_lyons_lp4_96k.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site1_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site1_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site2_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site2_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site3_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site3_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site4_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/b-format/koli_summer_site4_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site1_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site1_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site2_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site2_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site3_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site3_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site4_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-summer/mono/koli_summer_site4_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site1_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site1_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site2_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site2_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site3_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site3_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site4_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/b-format/koli_snow_site4_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site1_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site1_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site2_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site2_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site3_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site3_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site4_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/koli-national-park-winter/mono/koli_snow_site4_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/b-format/stalbans_a_wxyz.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/b-format/stalbans_b_wxyz.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/mono/stalbans_a_mono.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/mono/stalbans_b_mono.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/mono/stalbans_omni.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/stereo/stalbans_a_binaural.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/stereo/stalbans_a_ortf.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/stereo/stalbans_b_binaural.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/stereo/stalbans_b_ortf.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/surround-5-1/stalbans_a_williams.wav
+IRs/room.ir/OPENAIR/IRs/lady-chapel-st-albans-cathedral/surround-5-1/stalbans_b_williams.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S1R1_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S1R2_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S1R3_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S1R4_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S2R1_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S2R2_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S2R3_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/B-Format/S2R4_LiveRoom_IR_1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/Examples/singer_s1r1.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/Examples/singer_s1r4.wav
+IRs/room.ir/OPENAIR/IRs/Live Room (Physics and Electronic Engineering Buildings)/Examples/singer_s2r1.wav
+IRs/room.ir/OPENAIR/IRs/maes-howe/b-format/mh3_000_bformat_48k.wav
+IRs/room.ir/OPENAIR/IRs/maes-howe/stereo/mh3_000_ortf_48k.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r1.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r1_2.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r2.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r3.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r4.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r5.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r5_2.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s1r6.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s2r1.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s3r1.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s4r1.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s4r2.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s5r1.wav
+IRs/room.ir/OPENAIR/IRs/newgrange/b-format/newgrange_s6r1.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001B1_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001B2_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001F1_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001F2_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001L1_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001L2_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001R1_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-3order-Ambisonic-16channels/IR_EigenmikePL001R2_processed.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001B1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001B2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001F1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001F2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001L1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001L2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001R1_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/PL001/PL001-bformat/IR_EigenmikePL001R2_processed_Bformat.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/b-format/r1_bformat-48k.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/b-format/r1_bformat.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/mono/r1_omni.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/mono/r1_omni_48k.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/stereo/r1_ortf-48k.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/stereo/r1_ortf.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/surround-5-1/r1_williams-48k.wav
+IRs/room.ir/OPENAIR/IRs/r1-nuclear-reactor-hall/surround-5-1/r1_williams.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/fsfr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/fssr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/fstr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/ssfr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/sssr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/sstr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/tsfr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/tsfthr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/tssr.wav
+IRs/room.ir/OPENAIR/IRs/ron-cooke-hub-university-york/b-format/tstr_ir.wav
+IRs/room.ir/OPENAIR/IRs/saint-lawrence-church-molenbeek-wersbeek-belgium/stereo/ir_church_saint-laurentius_molenbeek_bekkevoort_belgium.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/b-format/r1_90_bformat.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/b-format/r2_90_bformat.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/b-format/r3_90_bformat.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/b-format/r4_90_bformat.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/b-format/r5_90_bformat.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/b-format/r6_90_bformat.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/mono/r1.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/mono/r2.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/mono/r3.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/mono/r4.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/mono/r5.wav
+IRs/room.ir/OPENAIR/IRs/shrine-and-parish-church-all-saints-north-street-_/mono/r6.wav
+IRs/room.ir/OPENAIR/IRs/slinky-ir/mono/slinky_ir.wav
+IRs/room.ir/OPENAIR/IRs/spokane-womans-club/stereo/spokane_womans_club_ir.wav
+IRs/room.ir/OPENAIR/IRs/sports-centre-university-york/b-format/sportscentre_wxyz.wav
+IRs/room.ir/OPENAIR/IRs/sports-centre-university-york/mono/sportscentre_cardioid.wav
+IRs/room.ir/OPENAIR/IRs/sports-centre-university-york/mono/sportscentre_omni.wav
+IRs/room.ir/OPENAIR/IRs/sports-centre-university-york/stereo/sportscentre_ortf.wav
+IRs/room.ir/OPENAIR/IRs/sports-centre-university-york/surround-5-1/sportscentre_williams.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp1_mp1_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp1_mp2_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp1_mp3_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp1_mp4_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp1_mp5_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp2_mp1_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp2_mp2_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp2_mp3_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/sp2_mp4_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/b-format/stairwell_ir_bformat_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp1_mp1_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp1_mp2_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp1_mp3_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp1_mp4_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp1_mp5_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp2_mp1_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp2_mp2_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp2_mp3_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/sp2_mp4_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/spring-lane-building-university-york/stereo/stairwell_ir_stereo_trimmed.wav
+IRs/room.ir/OPENAIR/IRs/st-andrews-church/b-format/lyd3_000_bformat_48k.wav
+IRs/room.ir/OPENAIR/IRs/st-andrews-church/stereo/lyd3_000_ortf_48k.wav
+IRs/room.ir/OPENAIR/IRs/st-georges-episcopal-church/stereo/st_georges_close.wav
+IRs/room.ir/OPENAIR/IRs/st-georges-episcopal-church/stereo/st_georges_far.wav
+IRs/room.ir/OPENAIR/IRs/st-georges-episcopal-church/stereo/st_georges_medium.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r10_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r10_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r10_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r11_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r11_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r11_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r12_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r12_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r12_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r13_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r13_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r13_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r14_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r14_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r14_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r15_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r15_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r15_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r16_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r16_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r16_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r17_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r17_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r17_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r18_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r18_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r18_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r19_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r19_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r19_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r1_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r1_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r1_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r20_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r20_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r20_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r21_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r21_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r21_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r22_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r22_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r22_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r23_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r23_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r23_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r24_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r24_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r24_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r25_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r25_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r25_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r26_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r26_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r26_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r2_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r2_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r2_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r3_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r3_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r3_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r4_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r4_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r4_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r5_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r5_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r5_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r6_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r6_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r6_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r7_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r7_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r7_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r8_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r8_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r8_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r9_1st_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r9_2nd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-national-centre-early-music/b-format/r9_3rd_configuration.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/1_st250_w.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/1_st250_x.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/1_st250_y.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/1_st250_z.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/2_st250_w.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/2_st250_x.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/2_st250_y.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/2_st250_z.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/3_st250_w.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/3_st250_x.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/3_st250_y.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/3_st250_z.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/4_st250_w.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/4_st250_x.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/4_st250_y.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/4_st250_z.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/5_st250_w.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/5_st250_x.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/5_st250_y.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/b-format/5_st250_z.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/1_c414_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/1_c414_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/1_nt1_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/1_nt1_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/2_c414_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/2_c414_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/2_nt1_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/2_nt1_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/3_c414_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/3_c414_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/3_nt1_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/3_nt1_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/4_c414_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/4_c414_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/4_nt1_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/4_nt1_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/5_c414_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/5_c414_r.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/5_nt1_l.wav
+IRs/room.ir/OPENAIR/IRs/st-margarets-church-ncem-5-piece-band-spatial-measurements/stereo/5_nt1_r.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/b-format/phase1_bformat.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/b-format/phase1_bformat_catt.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/b-format/phase2_bformat.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/b-format/phase3_bformat.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/stereo/phase1_stereo.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/stereo/phase2_stereo.wav
+IRs/room.ir/OPENAIR/IRs/st-marys-abbey-reconstruction/stereo/phase3_stereo.wav
+IRs/room.ir/OPENAIR/IRs/st-matthews-church-walsall/mono/ir_-_location_1_s1_-_r1.wav
+IRs/room.ir/OPENAIR/IRs/st-matthews-church-walsall/mono/ir_-_location_2_s1_-_r2.wav
+IRs/room.ir/OPENAIR/IRs/st-matthews-church-walsall/mono/ir_-_location_3_s1_-_r3.wav
+IRs/room.ir/OPENAIR/IRs/st-matthews-church-walsall/mono/ir_-_location_4_s2_-_r3.wav
+IRs/room.ir/OPENAIR/IRs/st-matthews-church-walsall/mono/ir_-_location_5_s2_-_r1.wav
+IRs/room.ir/OPENAIR/IRs/st-matthews-church-walsall/mono/ir_-_location_6_s2_-_r4.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington-model/b-format/stpatricks_s1r1.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington-model/b-format/stpatricks_s2r2.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington-model/b-format/stpatricks_s3r3.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington/b-format/soundfield_s1r1.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington/b-format/soundfield_s2r2.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington/b-format/soundfield_s3r3.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington/stereo/ortf_s1r1.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington/stereo/ortf_s2r2.wav
+IRs/room.ir/OPENAIR/IRs/st-patricks-church-patrington/stereo/ortf_s3r3.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P1 - S Dome R Nave Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P1T1 - S Dome R Nave.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P1T2 - S Dome R Nave.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P2 - S Nave R Dome Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P2T1 - S Nave R Dome.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P2T2 - S Nave R Dome.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P3 - S Dome R Dome Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P3T1 - S Dome R Dome (39).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P3T2 - S Dome R Dome (39).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P4 - S Choir R Choir Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P4T1 - S Choir R Choir .wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P4T2 - S Choir R Choir.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P5 - Geometric Stairs Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P5T1 - Geometric Stairs (18).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P5T2 - Geometric Stairs (18).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P6 - WG Away Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P6T1 - WG Away (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P6T2 - WG Away (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P7 - WG Facing Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P7T1 - WG Facing (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P7T2 - WG Facing (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P8 - Lib Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P8T1 - Lib (36).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/b-format/bformat_P8T2 - Lib (36).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P1 - S Dome R Nave Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P1T1 - S Dome R Nave.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P1T2 - S Dome R Nave.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P2 - S Nave R Dome Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P2T1 - S Nave R Dome.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P2T2 - S Nave R Dome.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P3 - S Dome R Dome Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P3T1 - S Dome R Dome (39).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P3T2 - S Dome R Dome (39).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P4 - S Choir R Choir Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P4T1 - S Choir R Choir .wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P4T2 - S Choir R Choir.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P5 - Geometric Stairs Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P5T1 - Geometric Stairs (18).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P5T2 - Geometric Stairs (18).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P6 - WG Away Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P6T1 - WG Away (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P6T2 - WG Away (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P7 - WG Facing Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P7T1 - WG Facing (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P7T2 - WG Facing (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P8 - Lib Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P8T1 - Lib (36).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/mono/mono_P8T2 - Lib (36).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P1 - S Dome R Nave Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P1T1 - S Dome R Nave.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P1T2 - S Dome R Nave.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P2 - S Nave R Dome Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P2T1 - S Nave R Dome.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P2T2 - S Nave R Dome.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P3 - S Dome R Dome Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P3T1 - S Dome R Dome (39).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P3T2 - S Dome R Dome (39).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P4 - S Choir R Choir Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P4T1 - S Choir R Choir .wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P4T2 - S Choir R Choir.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P5 - Geometric Stairs Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P5T1 - Geometric Stairs (18).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P5T2 - Geometric Stairs (18).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P6 - WG Away Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P6T1 - WG Away (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P6T2 - WG Away (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P7 - WG Facing Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P7T1 - WG Facing (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P7T2 - WG Facing (33).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P8 - Lib Average.wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P8T1 - Lib (36).wav
+IRs/room.ir/OPENAIR/IRs/st-pauls-cathedral/ms-stereo/msstereo_P8T2 - Lib (36).wav
+IRs/room.ir/OPENAIR/IRs/stairway-university-york/stereo/stairwell_ortf.wav
+IRs/room.ir/OPENAIR/IRs/terrys-factory-warehouse/b-format/terrys_warehouse_b_format.wav
+IRs/room.ir/OPENAIR/IRs/terrys-factory-warehouse/mono/terrys_warehouse_omni.wav
+IRs/room.ir/OPENAIR/IRs/terrys-factory-warehouse/stereo/terrys_warehouse_stereo.wav
+IRs/room.ir/OPENAIR/IRs/terrys-factory-warehouse/surround-5-1/terrys_warehouse_5-0.wav
+IRs/room.ir/OPENAIR/IRs/terrys-typing-room/b-format/terrys_typing_b_format.wav
+IRs/room.ir/OPENAIR/IRs/terrys-typing-room/mono/terrys_typing_omni.wav
+IRs/room.ir/OPENAIR/IRs/terrys-typing-room/stereo/terrys_typing_ortf.wav
+IRs/room.ir/OPENAIR/IRs/terrys-typing-room/surround-5-1/terrys_typing_5-0.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Averaged_Theatre41_IRs/theatre41_CenterAVG_32_48.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Averaged_Theatre41_IRs/theatre41_LeftAVG_32_48.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Averaged_Theatre41_IRs/theatre41_RightAVG_32_48.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/ESS_20_20000/Inverse_Sweep_20_to_20000_48000.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/ESS_20_20000/Sweep_20_to_20000_48000.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_C01_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_C02_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_C03_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_C04_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_C05_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HL01_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HL02_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HL03_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HL04_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HL05_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HR01_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HR02_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HR03_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HR04_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Individual_IR_Takes/theatre41_HR05_bformatIR_48k.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseCenter01.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseCenter02.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseCenter03.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseCenter04.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseCenter05.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseLeft01.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseLeft02.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseLeft03.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseLeft04.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseLeft05.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseRight01.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseRight02.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseRight03.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseRight04.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/Room_Sweeps/theatre41_bformat_houseRight05.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/theatre41_CenterAVG_32_48.wav
+IRs/room.ir/OPENAIR/IRs/Theatre41/voice_convolved.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/b-format/dales_site1_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/b-format/dales_site1_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/b-format/dales_site2_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/b-format/dales_site2_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/b-format/dales_site3_1way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/b-format/dales_site3_4way_bformat.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/mono/dales_site1_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/mono/dales_site1_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/mono/dales_site2_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/mono/dales_site2_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/mono/dales_site3_1way_mono.wav
+IRs/room.ir/OPENAIR/IRs/trollers-gill/mono/dales_site3_4way_mono.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source1domefareceiver2domelabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source1domefareceiver3domesibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source1domefareceiver4domedobformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source1domefareceiver5domemibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source2domelareceiver1domefabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source2domelareceiver3domesibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source2domelareceiver4domedobformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source2domelareceiver5domemibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source3domesireceiver1domefabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source3domesireceiver2domelabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source3domesireceiver4domedobformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source3domesireceiver5domemibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source4domedoreceiver1domefabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source4domedoreceiver2domelabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source4domedoreceiver3domesibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source4domedoreceiver5domemibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source5domemireceiver1domefabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source5domemireceiver2domelabformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source5domemireceiver3domesibformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/b-format/source5domemireceiver4domedobformat.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source1domefareceiver2domelabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source1domefareceiver3domesibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source1domefareceiver4domedobinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source1domefareceiver5domemibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source2domelareceiver1domefabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source2domelareceiver3domesibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source2domelareceiver4domedobinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source2domelareceiver5domemibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source3domesireceiver1domefabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source3domesireceiver2domelabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source3domesireceiver4domedobinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source3domesireceiver5domemibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source4domedoreceiver1domefabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source4domedoreceiver2domelabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source4domedoreceiver3domesibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source4domedoreceiver5domemibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source5domemireceiver1domefabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source5domemireceiver2domelabinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source5domemireceiver3domesibinaural.wav
+IRs/room.ir/OPENAIR/IRs/tvisongur-sound-sculpture-iceland-model/stereo/source5domemireceiver4domedobinaural.wav
+IRs/room.ir/OPENAIR/IRs/tyndall-bruce-monument/b-format/tyndall_bruce_b_format.wav
+IRs/room.ir/OPENAIR/IRs/tyndall-bruce-monument/mono/tyndall_bruce_omni.wav
+IRs/room.ir/OPENAIR/IRs/tyndall-bruce-monument/stereo/tyndall_bruce_ortf.wav
+IRs/room.ir/OPENAIR/IRs/tyndall-bruce-monument/surround-5-1/tyndall_bruce_5-0.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/b-format/ir_w_m5.s1.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/b-format/ir_x_m5.s1.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/b-format/ir_y_m5.s1.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/b-format/ir_z_m5.s1.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic2-pb.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic2-pb_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic3-1erpiso_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic3-pb_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic4-1erpiso_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic5-1erpiso_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_posic5-pb_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/mono/ir_stage_-_sfdc.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s1_p1.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s1_p2.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s1_p3.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s1_p4.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s1_p5.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s2_p1.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s2_p2.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s2_p3.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s2_p4.wav
+IRs/room.ir/OPENAIR/IRs/usina-del-arte-symphony-hall/stereo/usina_main_s2_p5.wav
+IRs/room.ir/OPENAIR/IRs/virtual-membranes/mono/circularoutput.wav
+IRs/room.ir/OPENAIR/IRs/virtual-membranes/mono/pacmanout.wav
+IRs/room.ir/OPENAIR/IRs/virtual-membranes/mono/radioactiveoutput.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/25t_ir_treeverb.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/25t_ir_wgw.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/courtyard_recorded_ir.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/courtyard_wgw.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/courtyard_wgw_skynode.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/ir_shoe_sdn.wav
+IRs/room.ir/OPENAIR/IRs/waveguide-web-example-audio/mono/ir_shoe_wgw.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_M30/S1R1_M30.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_M30/S1R2_M30.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_M30/S2R1_M30.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_M30/S2R2_M30.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S1R1_MS.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S1R1_SF.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S1R2_MS.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S1R2_SF.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S2R1_MS.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S2R1_SF.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S2R2_MS.wav
+IRs/room.ir/OPENAIR/IRs/wheldrake-wood/IR_SF/S2R2_SF.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s1_r1_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s1_r2_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s1_r3_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s1_r4_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s2_r1_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s2_r2_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s2_r3_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s2_r4_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s3_r1_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s3_r2_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s3_r3_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-guildhall-council-chamber/b-format/councilchamber_s3_r4_ir_1_96000.wav
+IRs/room.ir/OPENAIR/IRs/york-minster/b-format/minster1_bformat_48k.wav
+IRs/room.ir/OPENAIR/IRs/york-minster/stereo/minster1_000_ortf_48k.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_1_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_2_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_3_0_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_3_135_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_3_180_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_3_45_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_3_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_4_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_5_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_6_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_aula_carolina_1_7_90_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_booth_0_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_booth_0_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_booth_0_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_booth_1_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_booth_1_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_booth_1_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_0_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_0_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_0_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_0_4.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_0_5.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_0_6.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_1_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_1_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_1_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_1_4.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_1_5.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_lecture_1_6.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_0_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_0_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_0_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_0_4.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_0_5.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_1_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_1_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_1_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_1_4.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_meeting_1_5.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_office_0_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_office_0_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_office_0_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_office_1_1.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_office_1_2.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_office_1_3.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_0.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_105.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_135.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_15.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_165.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_180.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_30.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_45.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_60.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_75.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_1_90.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_0.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_105.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_135.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_15.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_165.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_180.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_30.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_45.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_60.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_75.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_2_90.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_0.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_105.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_135.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_15.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_165.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_180.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_30.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_45.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_60.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_75.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_binaural_stairway_1_3_90.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_bathroom_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_bathroom_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_bt_corridor_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_bt_office_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_bt_stairway_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_corridor_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_corridor_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_kitchen_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_kitchen_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_lecture1_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_lecture1_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_lecture_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_lecture_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_meeting_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_meeting_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_office_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_office_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_stairway1_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_stairway1_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_stairway2_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_stairway2_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_stairway_hfrp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/air_type1_air_phone_stairway_hhp.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom1_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom1_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom1_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom1_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom2_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom2_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom2_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_largeroom2_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom1_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom1_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom1_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom1_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom2_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom2_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom2_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_mediumroom2_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom1_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom1_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom1_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom1_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom2_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom2_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom2_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type1_rir_smallroom2_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom1_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom1_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom1_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom1_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom2_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom2_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom2_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom2_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom3_far_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom3_far_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom3_near_angla.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RVB2014_type2_rir_simroom3_near_anglb.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp000.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp010.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp020.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp030.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp040.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp060.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp080.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp100.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp140.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp160.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp170.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp180.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp190.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp200.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp210.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp220.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp230.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp240.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp250.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp260.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp270.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp280.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp290.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp300.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp310.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp320.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp330.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp340.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_ane_imp350.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1a_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp000.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp010.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp020.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp030.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp040.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp060.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp080.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp100.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp140.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp160.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp170.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1b_imp180.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp000.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp010.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp020.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp030.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp040.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp060.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp080.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp100.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp140.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp160.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp170.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_circle_e1c_imp180.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp010.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp030.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2a_imp170.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp010.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp030.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp150.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_e2b_imp170.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp060.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp080.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp100.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr1_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp060.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp080.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp100.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_jr2_imp120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp060.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp080.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp100.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp120.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type1_rir_cirline_ofc_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ane_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ane_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ane_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ane_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ane_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2a_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2a_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2a_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2a_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2a_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2b_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2b_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2b_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2b_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_e2b_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_jr1_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_jr1_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_jr1_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_jr1_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_jr1_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ofc_imp050.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ofc_imp070.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ofc_imp090.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ofc_imp110.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type2_rir_cirline_ofc_imp130.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type3_rir_cirline_ofc_imp_rev.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_000l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_000r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m10l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m10r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m20l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m20r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m30l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m30r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m40l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m40r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m50l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m50r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m60l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m60r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m70l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m70r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m80l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m80r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m90l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_m90r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p10l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p10r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p20l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p20r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p30l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p30r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p40l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p40r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p50l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p50r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p60l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p60r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p70l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p70r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p80l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p80r.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p90l.wav
+IRs/room.ir/RWCP_REVERB_AACHEN/real_rirs_isotropic_noises/RWCP_type4_rir_p90r.wav

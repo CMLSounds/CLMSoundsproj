@@ -1,0 +1,27 @@
+{
+  "inventory_paths": 4823,
+  "asset_candidates": 4515,
+  "categories": {
+    "02_Gabinetes_Altofalantes": 969,
+    "05_Revisao": 229,
+    "04_Ambientes": 1142,
+    "01_Amplificadores": 2,
+    "03_Microfones": 2173
+  },
+  "subcategories": {
+    "02_Gabinetes_Altofalantes/Guitarra": 802,
+    "02_Gabinetes_Altofalantes/Combos_e_amplificadores_microfonados": 143,
+    "05_Revisao/Modeladores": 167,
+    "05_Revisao/Amp_ou_gabinete_indeterminado": 62,
+    "02_Gabinetes_Altofalantes/Baixo": 24,
+    "04_Ambientes/Altiverb_AEIR_formato_proprietario": 44,
+    "01_Amplificadores/Baixo_DI": 2,
+    "03_Microfones/Arrays_espaciais_nao_emulacao_individual": 2173,
+    "04_Ambientes/RIR_WAV": 1098
+  },
+  "extensions": {
+    ".wav": 4471,
+    ".aeir": 44
+  },
+  "commercial_approved": 0
+}

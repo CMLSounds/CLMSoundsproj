@@ -1,0 +1,238 @@
+CLMSOUNDS — 05 Revisao
+Total: 229 candidatos
+Classificação preliminar por caminho; licenças não verificadas.
+
+=== Amp ou gabinete indeterminado (62) ===
+
+IRs/AMP.ir/Allston/Allston/allston 2x10.wav
+IRs/AMP.ir/Allston/Allston/allston 2x12.wav
+IRs/AMP.ir/Allston/Allston/allston classic.wav
+IRs/AMP.ir/Boxboro/Boxboro/boxboro 4x10.wav
+IRs/AMP.ir/Boxboro/Boxboro/boxboro combo.wav
+IRs/AMP.ir/Boxboro/Boxboro/boxboro jazz.wav
+IRs/AMP.ir/Brighton/Brighton/brighton vintage.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct -+in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct 1-+in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct 1in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct 2in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct Ofax -+in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct Ofax 1-+in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct Ofax 1in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct Ofax 2in.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 ct Prox.wav
+IRs/AMP.ir/Brighton/Brighton/Celestion G12H SM58/G12h 58 Prox Ofax.wav
+IRs/AMP.ir/Brockton/Brockton/Brockton Modified.wav
+IRs/AMP.ir/Brockton/Brockton/brockton stack.wav
+IRs/AMP.ir/Cambridge/Cambridge/cambridge 1x12.wav
+IRs/AMP.ir/Cambridge/Cambridge/cambridge reissue.wav
+IRs/AMP.ir/Canton/Canton/canton boutique.wav
+IRs/AMP.ir/Chelsea/Chelsea/chelsea 2x10.wav
+IRs/AMP.ir/Chelsea/Chelsea/chelsea classic.wav
+IRs/AMP.ir/Grafton/Grafton/grafton bass deluxe.wav
+IRs/AMP.ir/Grafton/Grafton/grafton bass.wav
+IRs/AMP.ir/Grafton/Grafton/grafton standard.wav
+IRs/AMP.ir/Hannover/Hannover/hannover bass.wav
+IRs/AMP.ir/Hannover/Hannover/hannover classic se.wav
+IRs/AMP.ir/Harvard/Harvard/harvard combo.wav
+IRs/AMP.ir/Harvard/Harvard/harvard standard.wav
+IRs/AMP.ir/Leicester/Leicester/leicester boutique.wav
+IRs/AMP.ir/Leicester/Leicester/leicester combo.wav
+IRs/AMP.ir/Leicester/Leicester/leicester stack.wav
+IRs/AMP.ir/Lincoln/Lincoln/lincoln standard.wav
+IRs/AMP.ir/Lincoln/Lincoln/lincoln vintage.wav
+IRs/AMP.ir/Mansfield/Mansfield/mansfield deluxe.wav
+IRs/AMP.ir/Mansfield/Mansfield/mansfield vintage.wav
+IRs/AMP.ir/Northbridge/Northbridge/northbridge 4x10.wav
+IRs/AMP.ir/Northbridge/Northbridge/northbridge 4x12.wav
+IRs/AMP.ir/Oakdale/Oakdale/oakdale 2x12.wav
+IRs/AMP.ir/Oakdale/Oakdale/oakdale bass.wav
+IRs/AMP.ir/Oakdale/Oakdale/oakdale modified.wav
+IRs/AMP.ir/Oakdale/Oakdale/oakdale vintage.wav
+IRs/AMP.ir/Oxford/Oxford/oxford 2x10.wav
+IRs/AMP.ir/Oxford/Oxford/oxford classic.wav
+IRs/AMP.ir/Princeton/Princeton/princeton 2x12.wav
+IRs/AMP.ir/Rockport/Rockport/rockport 2x10.wav
+IRs/AMP.ir/Rockport/Rockport/rockport combo.wav
+IRs/AMP.ir/Roslindale/Roslindale/roslindale 1x12.wav
+IRs/AMP.ir/Roslindale/Roslindale/roslindale bass.wav
+IRs/AMP.ir/Rutland/Rutland/rutland 1x12.wav
+IRs/AMP.ir/Sterling/Sterling/sterling boutique.wav
+IRs/AMP.ir/Sterling/Sterling/sterling combo.wav
+IRs/AMP.ir/Supermart/Supermart/supermart special.wav
+IRs/AMP.ir/Waltham/Waltham/waltham 2x12.wav
+IRs/AMP.ir/Waltham/Waltham/waltham 4x10.wav
+IRs/AMP.ir/Worcester/Worcester/worcester bright.wav
+IRs/AMP.ir/Worcester/Worcester/worcester modified.wav
+IRs/AMP.ir/Worcester/Worcester/worcester reissue.wav
+IRs/AMP.ir/Worcester/Worcester/worcester stack.wav
+IRs/AMP.ir/Worcester/Worcester/worcester standard.wav
+
+=== Modeladores (167) ===
+
+IRs/AMP.ir/Behringer Ultra-G/Behringer Ultra-G/Behringer Ultra-G Cabinet.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_00.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_01.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_02.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_03.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_04.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_05.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_06.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_07.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_08.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_09.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_10.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_11.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_12.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_13.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_14.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_15.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_16.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta floor SC_17.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_00.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_01.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_02.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_03.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_04.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_05.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_06.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_07.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_08.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_09.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_10.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_11.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_12.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_13.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_14.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_15.wav
+IRs/AMP.ir/Line 6 Vetta/Line 6 Vetta/Vetta up SC_16.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Marshall Off Axis.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Pod 4X10.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Pod 4X12.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/Black Panel (Fender Deluxe)/Vox AC30.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Marshall Off Axis.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Pod 4X10.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Pod 4X12.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/Boutique 1 (Dumble Overdrive Special Clean Channel)/Vox AC30.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Blackface Twin imp.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Line6 Flextone imp.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Marshall of axis.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Pod 4X10 imp.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Pod 4X12.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Vox AC30 imp.wav
+IRs/AMP.ir/POD/POD/Brit Class A 2 (Vox AC30 Non Top Boost)/Vox AC30.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Fender Tweed Champ.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Fender Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Marshall Off Axis.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Pod 4X10.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Pod 4X12.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/British Blues (Marshall JTM45)/Vox AC30.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Marshall Off Axis.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Pod 4X10.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Pod 4X12.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/British Hi Gain (Marshll JCM800)/Vox AC30.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Marshall of axis.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Marshall Vintage30.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Pod 4X10.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Pod 4X12.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/California Crunch (Mesa Boogie Clean)/Vox AC30.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Marshall Off Axis.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Marshall Stcock 70.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/No Cabinet.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Pod 2X12.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Pod 4x10.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Pod 4x12.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Vox AC15.wav
+IRs/AMP.ir/POD/POD/Tube Preamp/Vox AC30.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Blackface Deluxe.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Blackface Twin.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Fender Bassman.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Line6 Flextone.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Marshall off axis.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Marshall Stock 70.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Marshall Vintage 30.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Matchless Chieftain.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/No Cabinet.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Pod 4x10.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Pod 4x12.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Tweed Blues (pod 2x12) imp.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Tweed Champ.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Tweed Deluxe.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Vox AC15.wav
+IRs/AMP.ir/POD/POD/Tweed Blues (Fender Bassman)/Vox AC30.wav
